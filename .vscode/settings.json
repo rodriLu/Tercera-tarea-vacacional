@@ -1,0 +1,10 @@
+{
+    "files.autoSave": "afterDelay",
+    "workbench.colorTheme": "Palenight (Mild Contrast)",
+    "terminal.integrated.env.windows": {},
+    "cSpell.userWords": [
+        "Promedio" ,
+        "obtenerPromedio"
+    ],
+    "liveServer.settings.port": 5501
+}
